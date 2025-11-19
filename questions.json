@@ -1,0 +1,162 @@
+{
+  "heading": "Non-fiction Analysis",
+  "topics": [
+    {
+      "heading": "Non-fiction Analysis",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which of the following is a non-fiction text?"],
+    "options": [
+      { "text": "A myth" },
+      { "text": "A biography" },
+      { "text": "A fairy tale" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["What is the main idea of a non-fiction text?"],
+    "options": [
+      { "text": "A minor detail" },
+      { "text": "A funny sentence in the text" },
+      { "text": "The most important point the author wants to communicate" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["What are supporting details?"],
+    "options": [
+      { "text": "Extra words" },
+      { "text": "Facts or examples that explain the main idea" },
+      { "text": "The title of the text" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["What does the “author’s purpose” tell us?"],
+    "options": [
+      { "text": "Why did the author write the text" },
+      { "text": "How many pages does the book have" },
+      { "text": "Who edited the text" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which author’s purpose is common in non-fiction?"],
+    "options": [
+      { "text": "To entertain" },
+      { "text": "To describe and inform" },
+      { "text": "To frighten" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["What is text structure?"],
+    "options": [
+      { "text": "The size of the paragraphs" },
+      { "text": "The way information is organised" },
+      { "text": "The number of pictures" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which text structure shows similarities and differences?"],
+    "options": [
+      { "text": "Problem and solution" },
+      { "text": "Chronological order" },
+      { "text": "Compare and contrast" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which text structure lists events in the order they happened?"],
+    "options": [
+      { "text": "Chronological order" },
+      { "text": "Description" },
+      { "text": "Persuasion" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["What does “tone” mean in non-fiction?"],
+    "options": [
+      { "text": "The author’s attitude towards the topic" },
+      { "text": "The number of chapters" },
+      { "text": "The book’s price" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["What makes non-fiction reliable?"],
+    "options": [
+      { "text": "The writer’s imagination" },
+      { "text": "Accurate facts supported by evidence" },
+      { "text": "Opinions only" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["What is evidence in non-fiction?"],
+    "options": [
+      { "text": "A joke" },
+      { "text": "Data, research, or facts that support ideas" },
+      { "text": "A made-up character" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["Which statement is true about non-fiction?"],
+    "options": [
+      { "text": "It always contains imaginary characters" },
+      { "text": "It mixes real and fake facts" },
+      { "text": "It presents information that can be checked or verified" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["What does the proverb “If it ain’t broke, don’t fix it” mean?"],
+    "options": [
+      { "text": "You should always repair things" },
+      { "text": "Don’t change something that already works well" },
+      { "text": "Broken things can fix themselves" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["Which situation best matches the proverb “If you play with fire, you’ll get burned”?"],
+    "options": [
+      { "text": "A student who studies hard gets good marks" },
+      { "text": "A child who keeps running on a wet floor slips and falls" },
+      { "text": "A gardener watering plants in the morning" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["Which sentence best uses the word “seismic”?"],
+    "options": [
+      { "text": "She felt seismic excitement before the show." },
+      { "text": "The painter used seismic colours in his artwork." },
+      { "text": "Scientists measured seismic activity during the earthquake." }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
